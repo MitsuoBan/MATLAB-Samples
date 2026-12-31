@@ -4,31 +4,58 @@
 
 AIDS Clinical Trials Group (ACTG) Study 175 に関連する公開データを題材に、医学研究データの確認、記述統計、群間比較、回帰分析などを学ぶためのフォルダです。
 
-## 解析記録（追記欄）
+## データの出典（Data Source）
 
-このフォルダはテーマの器です。実際に使用するデータの版・変数・解析内容を確認したうえで、以下を記録してください。
+本プロジェクトでは、UCI Machine Learning Repository で公開されているACTG175データセットを使用しています。
 
-- **研究目的：** [研究上の問いを記載]
-- **データ出典：** [配布元の正式名称とURL]
-- **データ版・取得日：** [記載]
-- **対象者数：** [データ確認後に記載]
-- **主要評価項目：** [記載]
-- **説明変数・共変量：** [記載]
-- **欠測値の扱い：** [記載]
-- **解析方法：** [記載]
-- **結果：** [推定値、95%信頼区間、p値など]
-- **解釈と限界：** [記載]
-- **参考文献：** [原著論文・データ配布元]
+Dataset:
+AIDS Clinical Trials Group Study 175
 
-## 推奨する学習の順序
+Original Authors:
+S. Hammer, D. Katzenstein, M. Hughes,
+H. Gundacker, R. Schooley, R. Haubrich,
+W. K. Henry, M. Lederman, J. Phair,
+M. Niu, M. Hirsch, T. Merigan.
 
-1. データ辞書・コードブックを確認する。
-2. 研究デザイン、割付、追跡期間、評価項目を整理する。
-3. データ型、カテゴリ変数、欠測、範囲外値を点検する。
-4. 対象者背景と群別の記述統計を作成する。
-5. 研究課題に合った推定方法を選択する。
-6. 効果量・信頼区間・p値を合わせて解釈する。
-7. 解析上の仮定、バイアス、一般化可能性を記録する。
+Original Publication:
+1996, New England Journal of Medicine
+
+Data Repository:
+UCI Machine Learning Repository
+
+Dataset ID: 890
+
+DOI:
+https://doi.org/10.24432/C5ZG8F
+
+Dataset URL:
+https://archive.ics.uci.edu/dataset/890/aidsclinicaltrialsgroupstudy175
+
+License:
+Creative Commons Attribution 4.0 International
+(CC BY 4.0)
+
+https://creativecommons.org/licenses/by/4.0/
+
+## データの利用・加工について
+
+本プロジェクトでは、公開されているACTG175データを利用し、MATLABによる多変量解析の学習を目的として独自に分析を実施しました。
+
+主な加工・分析内容：
+
+1. 分析対象変数の選択
+2. 欠損値の確認
+3. カテゴリー変数のダミー変数化
+4. 重回帰分析
+5. HC3ロバスト標準誤差による推定
+6. 非線形性の検証
+7. 交互作用の検証
+8. ブートストラップによる内部検証
+9. ロバスト回帰による感度分析
+
+分析結果、グラフおよび考察は、本プロジェクトで独自に作成したものです。
+
+本分析は元データの提供者やUCI Machine Learning Repositoryによる公式な研究成果ではありません。
 
 ## 注意
 
